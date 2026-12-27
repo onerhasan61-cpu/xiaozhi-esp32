@@ -486,9 +486,9 @@ private:
     void LoadTrimsFromNVS() {
         Settings settings("otto_trims", false);
 
-        int left_leg = settings.GetInt("left_leg", 0);
+        int left_leg = settings.GetInt("left_leg", -25);
         int right_leg = settings.GetInt("right_leg", 0);
-        int left_foot = settings.GetInt("left_foot", 0);
+        int left_foot = settings.GetInt("left_foot", -45);
         int right_foot = settings.GetInt("right_foot", 0);
         int left_hand = settings.GetInt("left_hand", 0);
         int right_hand = settings.GetInt("right_hand", 0);
