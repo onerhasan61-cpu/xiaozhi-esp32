@@ -41,10 +41,10 @@ void OttoEmojiDisplay::SetupUI() {
         lv_obj_set_size(preview_image_, width_, height_);
     }
 {
-        DisplayLockGuard lock(this);
-        if (emoji_box_ != nullptr) {
-            lv_obj_add_flag(emoji_box_, LV_OBJ_FLAG_HIDDEN);
-        }
+        
+        
+            
+        
         lv_obj_t* scr = lv_scr_act();
         for (int i = 0; i < 2; i++) {
             lv_obj_t* eye = lv_obj_create(scr);
