@@ -40,32 +40,14 @@ void OttoEmojiDisplay::SetupUI() {
         DisplayLockGuard lock(this);
         lv_obj_set_size(preview_image_, width_, height_);
     }
-{
+
         
         
             
         
-        lv_obj_t* scr = lv_scr_act();
-        for (int i = 0; i < 2; i++) {
-            lv_obj_t* eye = lv_obj_create(scr);
-            lv_obj_set_size(eye, 90, 120);
-            lv_obj_set_style_radius(eye, 35, 0);
-            lv_obj_set_style_bg_color(eye, lv_color_hex(0x00E5FF), 0);
-            lv_obj_set_style_bg_opa(eye, LV_OPA_COVER, 0);
-            lv_obj_set_style_border_width(eye, 4, 0);
-            lv_obj_set_style_border_color(eye, lv_color_white(), 0);
-            lv_obj_align(eye, LV_ALIGN_CENTER, (i == 0) ? -58 : 58, -15);
-            lv_obj_clear_flag(eye, LV_OBJ_FLAG_SCROLLABLE);
-
-            lv_obj_t* pupil = lv_obj_create(eye);
-            lv_obj_set_size(pupil, 28, 28);
-            lv_obj_set_style_radius(pupil, LV_RADIUS_CIRCLE, 0);
-            lv_obj_set_style_bg_color(pupil, lv_color_white(), 0);
-            lv_obj_set_style_border_width(pupil, 0, 0);
-            lv_obj_align(pupil, LV_ALIGN_TOP_RIGHT, -10, 12);
-        }
-    }
-    // Set default emotion after UI is initialized
+      
+    
+    
     SetEmotion("staticstate");
 }
 
