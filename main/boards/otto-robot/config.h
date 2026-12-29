@@ -132,7 +132,7 @@ constexpr HardwareConfig NON_CAMERA_VERSION_CONFIG = {
     .audio_i2s_spk_gpio_bclk = GPIO_NUM_15,
     .audio_i2s_spk_gpio_lrck = GPIO_NUM_16,
 
-    .display_backlight_pin = GPIO_NUM_NC,
+    .display_backlight_pin = GPIO_NUM_13,
     .display_mosi_pin = GPIO_NUM_47,
     .display_clk_pin = GPIO_NUM_21,
     .display_dc_pin = GPIO_NUM_41,
