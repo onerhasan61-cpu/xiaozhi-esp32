@@ -136,7 +136,7 @@ constexpr HardwareConfig NON_CAMERA_VERSION_CONFIG = {
     .display_mosi_pin = GPIO_NUM_47,
     .display_clk_pin = GPIO_NUM_21,
     .display_dc_pin = GPIO_NUM_41,
-    .display_rst_pin = GPIO_NUM_42,
+    .display_rst_pin = GPIO_NUM_NC,
     .display_cs_pin = GPIO_NUM_40,
 
     .i2c_sda_pin = GPIO_NUM_NC,
