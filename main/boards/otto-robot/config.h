@@ -132,11 +132,11 @@ constexpr HardwareConfig NON_CAMERA_VERSION_CONFIG = {
     .audio_i2s_spk_gpio_bclk = GPIO_NUM_15,
     .audio_i2s_spk_gpio_lrck = GPIO_NUM_16,
 
-    .display_backlight_pin = GPIO_NUM_42,
+    .display_backlight_pin = GPIO_NUM_NC,
     .display_mosi_pin = GPIO_NUM_47,
     .display_clk_pin = GPIO_NUM_21,
-    .display_dc_pin = GPIO_NUM_45,
-    .display_rst_pin = GPIO_NUM_41,
+    .display_dc_pin = GPIO_NUM_41,
+    .display_rst_pin = GPIO_NUM_42,
     .display_cs_pin = GPIO_NUM_40,
 
     .i2c_sda_pin = GPIO_NUM_NC,
@@ -172,7 +172,7 @@ constexpr HardwareConfig NON_CAMERA_VERSION_CONFIG = {
 #define DISPLAY_OFFSET_X 0
 #define DISPLAY_OFFSET_Y 0
 #define DISPLAY_BACKLIGHT_OUTPUT_INVERT false
-#define DISPLAY_SPI_MODE 3
+#define DISPLAY_SPI_MODE 0
 
 #define BOOT_BUTTON_GPIO GPIO_NUM_0
 
