@@ -135,9 +135,9 @@ constexpr HardwareConfig NON_CAMERA_VERSION_CONFIG = {
     .display_backlight_pin = GPIO_NUM_13,
     .display_mosi_pin = GPIO_NUM_47,
     .display_clk_pin = GPIO_NUM_21,
-    .display_dc_pin = GPIO_NUM_41,
+    .display_dc_pin = GPIO_NUM_40,
     .display_rst_pin = GPIO_NUM_14,
-    .display_cs_pin = GPIO_NUM_40,
+    .display_cs_pin = GPIO_NUM_41,
 
     .i2c_sda_pin = GPIO_NUM_NC,
     .i2c_scl_pin = GPIO_NUM_NC,
@@ -167,7 +167,7 @@ constexpr HardwareConfig NON_CAMERA_VERSION_CONFIG = {
 #define DISPLAY_MIRROR_X false
 #define DISPLAY_MIRROR_Y false
 #define DISPLAY_SWAP_XY false
-#define DISPLAY_INVERT_COLOR true
+#define DISPLAY_INVERT_COLOR false
 #define DISPLAY_RGB_ORDER LCD_RGB_ELEMENT_ORDER_RGB
 #define DISPLAY_OFFSET_X 0
 #define DISPLAY_OFFSET_Y 0
